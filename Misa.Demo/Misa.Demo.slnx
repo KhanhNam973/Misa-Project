@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Misa.Core/Misa.Core.csproj" />
+  <Project Path="Misa_App_Api/Misa_App_Api.csproj" />
+  <Project Path="Misa_Infrastructure/Misa_Infrastructure.csproj" />
+</Solution>
