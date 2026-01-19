@@ -1,0 +1,38 @@
+# =================================
+# .NET (BE)
+# =================================
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.dll
+*.pdb
+*.exe
+*.cache
+*.dbmdl
+*.log
+*.vspscc
+TestResults/
+
+# =================================
+# Node / Vue (FE)
+# =================================
+node_modules/
+dist/
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+.vscode/
+.DS_Store
+.env.local
+.env.*.local
+package-lock.json
+yarn.lock
+
+# =================================
+# System
+# =================================
+Thumbs.db
+ehthumbs.db
+Desktop.ini
