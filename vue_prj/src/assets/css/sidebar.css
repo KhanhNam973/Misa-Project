@@ -1,0 +1,33 @@
+/* ===============================
+    SIDEBAR LAYOUT & APPEARANCE
+================================ */
+
+.sidebar-item-list{
+    height: 90%;
+    background: transparent;
+    padding-top: 32px;
+    padding-bottom: 16px;
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+}
+
+/* ===============================
+    SIDEBAR ITEM STYLES
+================================ */
+.sidebar-item {
+    list-style: none;
+    /* Ghi đè padding từ p-12 */
+    padding-top: 16px; 
+    padding-bottom: 16px;
+    padding-left: 12px;
+    padding-right: 12px;
+    justify-content: flex-start; 
+}
+
+.sidebar-item.active {
+    background: #3b82f6;
+    border-radius: 6px;
+    margin: 0 8px;
+    color: #fff; /* Chữ màu trắng khi active */
+}

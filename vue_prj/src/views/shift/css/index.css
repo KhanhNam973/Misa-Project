@@ -1,0 +1,11 @@
+/* src/views/shift/css/index.css */
+@import "./layout.css";
+@import "./table.css";
+@import "./menu.css";
+@import "./button.css";
+@import "./badge.css";
+@import "./icon.css";
+@import "./modal.css";
+@import "./input.css";
+@import "./text.css";
+@import "./tag.css";

@@ -1,0 +1,240 @@
+.icon-tabs{
+    mask-image: url("../icons/icon_shift.svg");
+    mask-position: -1px -37px;
+    background-color: gray;
+    width: 20px;
+    height: 20px;    
+}
+
+.icon-produce{
+    background-image: url("../icons/icon_sanxuat.svg");
+    width: 30px;
+    height: 30px;
+    background-repeat: no-repeat;
+    background-size: contain;
+
+}
+
+.icon-user-control {
+    width: 24px;
+    height: 24px;
+    background-image: url("../icons/use-control-icon.svg");
+    background-repeat: no-repeat;
+    background-position: center;
+    display: inline-block;
+    cursor: pointer;
+}
+
+.icon-add{
+    mask-position: -361px -702px;
+    background-color: white;
+}
+
+.icon-search{
+    mask-position: -1px -1px;
+    background-color: gray;
+    height: 14px;
+    width: 14px;
+}
+
+.icon-shorten{
+    mask-position: -200px -141px;
+    background-color: white;
+    width: 14px;
+    height: 14px;
+}
+
+.icon-expand{
+    mask-position: -224px -141px;
+    background-color: white;
+    width: 14px;
+    height: 14px;
+}
+
+.icon-message{
+    mask-position: -75px -848px;
+    background-color: blue; 
+}
+
+.icon-more-option{
+    mask-position: -33px -48px;
+    width: 16px;
+    height: 16px;
+    background-color: gray;
+}
+
+.icon-add-more-candidate{
+    mask-position: -33px -48px;
+    width: 16px;
+    height: 16px;
+    background-color: white;
+}
+
+/* Trong file chứa định nghĩa icon-add-other */
+.icon-add-other {
+    mask-position: -367px -705px;
+    background-color: #2f80ed; 
+    /* Thu nhỏ kích thước icon */
+    width: 16px; 
+    height: 16px;
+
+    /* Tùy chỉnh vị trí mask nếu cần (nếu ảnh sprite bị lệch sau khi thu nhỏ) */
+    /* mask-position có thể cần được điều chỉnh nếu bạn sử dụng ảnh sprite lớn */
+}
+
+.icon-remove{
+    mask-position: -65px -97px;
+    width: 14px;
+    height: 14px;
+}
+
+.icon-AI{
+    mask-image: url(../icons/ai-search-candidate-start.svg);
+    mask-position: -3px -3px;
+    background-color: white;
+}
+
+.icon-reload-shift{
+    mask-image: url(../icons/icon_shift.svg);
+    mask-position: -114px -2px;
+    background-color: white;
+}
+
+.icon-shift{
+    mask: url('/src/assets/icons/icon_shift.svg') no-repeat;
+    background-color: currentColor; 
+}
+
+.icon-no-sort {
+    width: 16px;
+    height: 16px;
+    mask-position: -176px 0px;
+    background-color: #4b5563;
+}
+
+.icon-sort-asc {
+    width: 16px;
+    height: 16px;
+    mask-position: -512px 0px;
+    background-color: #4b5563;
+}
+
+.icon-sort-desc {
+    width: 16px;
+    height: 16px;
+    mask-position: -528px 0px;
+    background-color: #4b5563;
+}
+
+.icon-pin {
+    width: 16px;
+    height: 16px;
+    mask-position: -432px 0px;
+    background-color: #4b5563;
+}
+
+.icon-unpin {
+    width: 16px;
+    height: 16px;
+    mask-position: -592px 0px;
+    background-color: #4b5563;
+}
+
+.icon-bell{
+    mask-position: -24px -36px;
+    background-color: #4b5563;
+    width: 24px;
+    height: 24px;
+}
+
+.icon-question{
+    mask-position: -48px -36px;
+    width: 24px;
+    height: 24px;
+}
+
+.icon-warning{
+    width: 20px;
+    height: 20px;
+    background: url('/src/assets/icons/icon_sanxuat2.svg') no-repeat -188px -169px;
+}
+
+.icon-error{
+    width: 20px;
+    height: 20px;
+    background: url('/src/assets/icons/icon_sanxuat2.svg') no-repeat -249px -169px;
+}
+
+.icon-close {mask-position: -341px -37px; background-color: gray; width: 20px; height: 20px; }
+
+/* --- 1. Class gốc thiết lập khung hình cho tất cả icon sidebar --- */
+.icon-sidebar {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+    background-color: currentColor; 
+    -webkit-mask-image: url("/src/assets/icons/icon_sanxuat2.svg");
+    mask-image: url("/src/assets/icons/icon_sanxuat2.svg");
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: auto; 
+    mask-size: auto;
+}
+
+.icon-dashboard { -webkit-mask-position: -6px -7px;   mask-position: -6px -7px; }
+.icon-order     { -webkit-mask-position: -344px -86px; mask-position: -344px -86px; }
+.icon-plan      { -webkit-mask-position: -32px -7px;  mask-position: -32px -7px; }
+.icon-execute   { -webkit-mask-position: -57px -7px;  mask-position: -57px -7px; }
+.icon-quality   { -webkit-mask-position: -110px -6px; mask-position: -110px -6px; }
+.icon-warehouse { -webkit-mask-position: -84px -6px;  mask-position: -84px -6px; }
+.icon-task      { -webkit-mask-position: -318px -6px; mask-position: -318px -6px; }
+.icon-trace     { -webkit-mask-position: -136px -86px; mask-position: -136px -86px; }
+.icon-report    { -webkit-mask-position: -214px -7px; mask-position: -214px -7px; }
+.icon-product   { -webkit-mask-position: -136px -6px; mask-position: -136px -6px; }
+.icon-process   { -webkit-mask-position: -162px -6px; mask-position: -162px -6px; }
+.icon-capacity  { -webkit-mask-position: -189px -6px; mask-position: -189px -6px; }
+.icon-category  { -webkit-mask-position: -240px -6px; mask-position: -240px -6px; }
+.icon-setting   { -webkit-mask-position: -266px -6px; mask-position: -266px -6px; }
+
+.icon-shink {
+    mask-position: -142px -18px;
+    width: 20px;
+    height: 20px;
+}
+
+.icon-open {
+    mask-position: -162px -18px;
+    width: 20px;
+    height: 20px;
+}
+
+
+.icon-header{
+    mask: url('/src/assets/icons/icon_header.svg') no-repeat;
+    background-color: #4b5563;
+    height: 24px;
+    width: 24px;
+}
+
+.icon-download{
+    mask-position: -744px -36px;
+}
+
+.icon-package{
+    height: 24px;
+    width: 24px;
+    background: url('/src/assets/icons/icon_package.svg');
+}
+
+.icon-dot-horizontal{
+    mask-position: -8px -428px;
+    width: 24px;
+    height: 24px;
+}
+
+.icon-knowledge {
+    background: url('/src/assets/icons/icon-knowledge.svg') no-repeat;
+    height: 24px;
+    width: 24px;
+}

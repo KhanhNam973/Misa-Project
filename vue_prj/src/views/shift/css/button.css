@@ -1,0 +1,181 @@
+.action-wrapper {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    overflow: visible !important;
+}
+
+.action-overlay {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 100%;
+}
+
+.btn-circle {
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50% !important;
+    border: 1px solid transparent;
+    background: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+/* Trạng thái khi hover dòng hoặc dòng được chọn */
+.is-selected .btn-circle,
+.shift-row:hover .btn-circle {
+    background-color: #fff !important;
+    border: 1px solid #e5e7eb !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Nút điều hướng phân trang */
+.btn-nav {
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    transition: all 0.2s;
+}
+
+.btn-nav:hover:not(:disabled) {
+    background-color: #f0f0f0;
+    border-radius: 4px;
+}
+
+.btn-nav:disabled {
+    cursor: not-allowed;
+    opacity: 0.3;
+}
+
+.btn {
+    padding: 8px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 13px;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.btn-add {
+    height: 28px;
+    width: 80px;
+}
+
+.btn-primary {
+    background-color: #009b71;
+    color: #fff;
+    border: 1px solid;
+}
+
+.btn-primary:hover {
+    background-color: #024634;
+    border-color: #024634;
+}
+
+/* Container chứa toàn bộ khu vực thao tác hàng loạt */
+.bulk-actions-area {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+/* Đường kẻ dọc ngăn cách với ô tìm kiếm */
+.divider-vertical {
+    background-color: #e5e7eb;
+    margin: 0 8px;
+}
+
+/* Text "Đã chọn X" */
+.selected-text {
+    color: #111827;
+    margin-right: 4px;
+}
+
+/* Nút Bỏ chọn: Màu xanh lá, không viền, hover gạch chân */
+.btn-unselect {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #009b71; /* Màu xanh lá thương hiệu của bạn */
+    font-size: 14px;
+    cursor: pointer;
+    margin-right: 20px; /* Khoảng cách đến nhóm nút chức năng */
+    font-family: inherit;
+}
+
+.btn-unselect:hover {
+    text-decoration: underline;
+}
+
+/* Nhóm các nút chức năng (Sử dụng, Ngừng sử dụng, Xóa) */
+.action-buttons-group {
+    display: flex;
+    gap: 10px; /* Khoảng cách giữa các nút chức năng */
+}
+
+/* Định dạng chung cho nút có outline */
+.btn-action-outline {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0 12px;
+    height: 32px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    background: #fff;
+    transition: all 0.2s;
+}
+
+/* Màu cho nút Sử dụng */
+.btn-use-bulk {
+    border: 1px solid #009b71;
+    color: #009b71;
+}
+.btn-use-bulk:hover {
+    background-color: #f0fdf4;
+}
+
+/* Màu cho nút Ngừng sử dụng & Xóa */
+.btn-stop-bulk, .btn-delete-bulk {
+    border: 1px solid #dc2626;
+    color: #dc2626;
+}
+.btn-stop-bulk:hover, .btn-delete-bulk:hover {
+    background-color: #fef2f2;
+}
+
+/* Icon trong nút */
+.btn-action-outline i {
+    font-size: 16px;
+}
+
+/* Nút xóa tất cả */
+.btn-clear-all-filter {
+    background: none;
+    border: none;
+    color: #ed1c24; 
+    cursor: pointer;
+    font-size: 13px;
+    padding: 4px 8px;
+    text-decoration: none;
+}
+
+.btn-clear-all-filter:hover {
+    color: #dc2626; 
+    text-decoration: underline;
+}
+

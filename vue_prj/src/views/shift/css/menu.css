@@ -1,0 +1,40 @@
+/* --- Khối Context Menu --- */
+.context-menu {
+    position: absolute;
+    /* Mặc định luôn hiện xuống dưới */
+    top: 100%; 
+    right: 0;
+    margin-top: 4px;
+    
+    background: #fff;
+    border-radius: 4px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    z-index: 999999 !important;
+    min-width: 160px;
+    padding: 6px 0;
+    border: 1px solid #e5e7eb;
+}
+
+.main-table tbody tr:last-child:nth-child(n+15) .context-menu {
+    top: auto;
+    bottom: 100%;
+    margin-top: 0;
+    margin-bottom: 4px;
+}
+
+/* --- Menu Items --- */
+.menu-item {
+    display: flex;
+    align-items: center;
+    padding: 10px 16px;
+    font-size: 14px;
+    color: #111827;
+    cursor: pointer;
+    transition: background 0.2s;
+    gap: 12px;
+}
+
+.menu-item:hover {
+    background-color: #f3f4f6;
+    color: #009b71; /* Màu chủ đạo của bạn */
+}

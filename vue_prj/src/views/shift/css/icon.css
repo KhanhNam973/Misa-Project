@@ -1,0 +1,109 @@
+.header-filter-icon:hover {
+    background-color: #e5e7eb;
+}
+
+.icon-edit-shift, .icon-more-activity {
+    width: 12px;
+    height: 12px;
+    background-color: #6b7280;
+    mask-size: contain;
+}
+
+.btn-circle:hover .icon-edit-shift,
+.btn-circle:hover .icon-more-activity {
+    background-color: #009b71 !important;
+}
+
+.icon-shift{
+    mask: url('/src/assets/icons/icon_shift.svg') no-repeat;
+}
+
+.icon-reload-shift { mask-position: -114px -2px; background-color: black; width: 12px; height: 12px; display: inline-block; }
+
+.icon-duplicate { mask-position: -226px -2px; background-color: gray; width: 12px; height: 12px; }
+
+.icon-stop-using {mask-position: -177px -1px; background-color: gray; width: 14px; height: 14px; }
+
+.icon-delete { mask-position:  -148px -107px; background-color: #dc2626; width: 16px; height: 18px; }
+
+.icon-edit-shift { mask-position: -274px -2px; }
+
+.icon-more-activity { mask-position: -290px -2px;}
+
+.icon-first { mask-position: -148px -3px; background-color: black; width: 9px; height: 10px; }
+
+.icon-prev  {mask-position: -53px -3px; background-color: black; width: 9px; height: 10px; }
+
+.icon-next  { mask-position: -69px -3px; background-color: black; width: 9px; height: 10px; }
+
+.icon-last  { mask-position: -164px -3px; background-color: black; width: 9px; height: 10px; }
+
+.icon-add  {mask-position: -83px -3px; background-color: white; width: 10px; height: 10px; }
+
+.icon-close {mask-position: -341px -37px; background-color: gray; width: 20px; height: 20px; }
+
+.icon-help { mask-position: -50px -38px; background-color: gray; width: 20px; height: 20px;}
+
+.icon-clock { mask-position: -385px -1px; background-color: gray; width: 14px; height: 14px;}
+
+.icon-change-using {mask-position: -193px -1px; background-color: gray; width: 14px; height: 14px;}
+
+.icon-sort-asc {
+    -webkit-mask-position: -512px 0px;
+    mask-position: -512px 0px;
+}
+
+.icon-sort-desc {
+    -webkit-mask-position: -528px 0px;
+    mask-position: -528px 0px;
+}
+
+.icon-advance-filter{
+    width: 12px;
+	height: 13px;
+    background-color: rgb(52, 52, 52);
+    mask-position: -546px -2px;
+}
+
+.icon-calendar {
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 12px;
+    height: 1px;
+    background-color: #666;
+    pointer-events: none;
+    mask-position: -370px -1px;
+}
+
+
+.no-data-image {
+    /* Đường dẫn đến file sprite của dự án */
+    background-image: url('/src/assets/icons/No_Shift_Found.svg'); 
+    background-repeat: no-repeat;
+    
+    /* Tọa độ và kích thước bạn đã nêu */
+    background-position: -53px -13px;
+    width: 144px;
+    height: 74px;
+    
+    margin-bottom: 12px;
+}
+
+/* Icon filter filled (khi có filter) */
+.icon-filter-filled {
+    background-color: #4b5563;
+    mask-position: -722px -2px;
+    /* Điều chỉnh vị trí icon trong sprite */
+    width: 13px;
+    height: 13px;
+}
+
+.icon-close-filter-header {
+    mask-position: -304px -20px;
+    background-color: gray;
+    width: 12px;
+    height: 12px;
+    margin-left: 6px;
+}

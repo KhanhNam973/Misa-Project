@@ -1,0 +1,167 @@
+/* --- Khung chứa bảng --- */
+.table-container {
+    overflow: visible !important;
+}
+
+.table-wrapper {
+    height: 550px;
+    overflow: auto; /* Viết gọn cho cả x và y */
+    position: relative;
+    min-height: 250px;
+    border: 1px solid #e5e7eb;
+}
+
+/* --- Cấu trúc Bảng --- */
+.main-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    table-layout: fixed;
+}
+
+/* --- Header & Cell (Gộp chung các thuộc tính cơ bản) --- */
+.main-table thead th, 
+.main-table tbody td {
+    height: 32px;
+    padding: 0 12px;
+    font-size: 14px;
+    box-sizing: border-box;
+    white-space: nowrap;
+}
+
+/* --- Xử lý riêng cho Header (Gộp 2 đoạn cũ làm 1) --- */
+.main-table thead th {
+    position: sticky;
+    top: 0;
+    z-index: 30;
+    background: #f9fafb;
+    font-weight: 600;
+    color: #111827;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+    padding-right: 32px !important; /* Chừa chỗ cho phễu */
+    cursor: pointer;
+}
+
+/* --- Nội dung và Filter trong Header --- */
+.header-main-content {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.header-filter-icon {
+    position: absolute;
+    right: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    visibility: hidden;
+    opacity: 0;
+    transition: all 0.2s ease;
+    z-index: 2;
+}
+
+.main-table thead th:hover .header-filter-icon {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* --- Body Cells --- */
+.main-table tbody td {
+    border-bottom: 1px solid #f3f4f6;
+    background-color: #fff;
+    transition: background-color 0.15s;
+}
+
+/* --- Cột Sticky (Gộp thuộc tính chung của Action và Checkbox) --- */
+.sticky-action-column,
+.sticky-checkbox-column {
+    position: sticky;
+    z-index: 20;
+    background-color: inherit;
+}
+
+.sticky-action-column {
+    right: 0;
+    width: 80px;
+    border-left: 1px solid #f3f4f6;
+    overflow: visible !important;
+}
+
+.sticky-checkbox-column {
+    left: 0;
+    width: 40px;
+    border-right: 1px solid #f3f4f6;
+    text-align: center;
+}
+
+/* Header của cột Sticky (Giữ nguyên z-index cao để đè body) */
+.header-checkbox-sticky {
+    position: sticky !important;
+    left: 0;
+    z-index: 45 !important;
+    background: #f9fafb !important;
+}
+
+.header-blank {
+    position: sticky !important;
+    right: 0;
+    z-index: 40;
+    background: #f9fafb !important;
+}
+
+/* --- Trạng thái dòng --- */
+.shift-row { position: relative; }
+
+.shift-row:hover td { background-color: #f3f4f6 !important; }
+
+.shift-row.is-selected td { background-color: #b9f2d7 !important; }
+
+.shift-row.has-menu-active { z-index: 100 !important; }
+
+.shift-row.has-menu-active .sticky-action-column { z-index: 101 !important; }
+
+/* --- Tiện ích bổ sung --- */
+.resizer {
+    position: absolute;
+    right: 0; top: 0; width: 4px; height: 100%;
+    cursor: col-resize;
+    z-index: 11;
+}
+.resizer:hover { background-color: #bbb; }
+
+.status-badge {
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+}
+
+.no-data-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 80px 0;
+    background-color: #fff;
+    position: sticky;
+    left: 0;
+}
+
+/* Container chứa các tag */
+.active-filters-bar {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-left: 12px;
+}
+

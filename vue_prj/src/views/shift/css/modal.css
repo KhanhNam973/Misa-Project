@@ -1,0 +1,78 @@
+/* --- Base Modal Styles --- */
+.m-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.m-modal-container {
+  width: 680px;
+  background: #fff;
+  border-radius: 3px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+}
+
+.m-modal-header {
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.m-modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111;
+}
+
+.m-header-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.m-modal-body {
+  padding: 20px;
+}
+
+.m-modal-footer {
+  padding: 12px 20px;
+  background: #f8f8f8;
+  border-top: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* --- Row & Layout --- */
+.m-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.m-flex-2 {
+  display: flex;
+}
+
+.m-flex-item {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.m-label-container {
+  flex: 0 0 145px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111;
+  white-space: nowrap;
+}
+
+.padd-l-20 {
+  flex: 0 0 190px;
+}

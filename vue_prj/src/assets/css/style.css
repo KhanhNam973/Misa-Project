@@ -1,0 +1,255 @@
+/* ==========================================================================
+    1. BASE RESET & GLOBAL STYLES
+   ========================================================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body, #app {
+    height: 100%;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    color: #333;
+    background-color: #f5f6fa;
+}
+
+body {
+    font-size: 14px;
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    overflow: hidden;
+}
+
+/* ==========================================================================
+    2. LAYOUT SECTIONS (CẤU TRÚC CHÍNH)
+   ========================================================================== */
+header {
+    height: 56px;
+    flex-shrink: 0;
+    background: #fff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+/* Wrapper chứa Sidebar và Main Content */
+.display-flex.flex-1 {
+    display: flex; /* Quan trọng để Sidebar nằm ngang */
+    flex: 1;
+    min-height: 0;
+}
+
+aside {
+    width: 240px;
+    flex-shrink: 0;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+}
+
+/* ==========================================================================
+    3. HEADER SPECIFIC (HÌNH NOEL & SEARCH)
+   ========================================================================== */
+.header-left-wrapper { 
+    position: relative; 
+    display: flex;
+    align-items: center;
+}
+
+/* Ảnh nền Noel - Dùng pointer-events để không bị lỗi không click được input */
+.header-left-wrapper::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 190px; 
+    height: 100%;
+    background-position: left;
+    background-repeat: no-repeat;
+    background-size: cover;
+    pointer-events: none; 
+    z-index: 0;
+}
+
+.header-left-wrapper .header-search-input { 
+    width: 320px; 
+    position: relative; 
+    z-index: 1; 
+}
+
+.header-content-item { position: relative; z-index: 2; }
+.tabs-icon-style { margin-left: 12px; margin-right: 32px; position: relative; z-index: 2; }
+
+/* SEARCH BOX */
+.search-input-wrapper {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+}
+
+.search-input-wrapper .icon-search {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+.header-search-input {
+    padding-left: 36px !important;
+    height: 36px;
+}
+
+
+.btn-AI {
+    width: 360px;
+    padding-left: 40px !important; 
+    height: 38px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+/* ==========================================================================
+    4. COMPONENTS (BUTTON, INPUT, CARD)
+   ========================================================================== */
+.btn {
+    height: 36px;
+    padding: 0 16px;
+    border-radius: 6px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+.btn-primary { background-color: #2f80ed; color: #fff; }
+.btn-primary:hover { background-color: #1f6fe0; }
+.btn-outline { background-color: #fff; border-color: #dcdcdc; color: #333; }
+
+/* Cụm nút Add (Split Button) */
+.btn-group {
+    display: inline-flex;
+    align-items: stretch;
+    border-radius: 4px;
+    overflow: hidden;
+}
+/* .btn-add-main {
+    border-top-right-radius: 0 !important;
+    border-bottom-right-radius: 0 !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.2) !important;
+    white-space: nowrap;
+} */
+.btn-add-arrow {
+    border-top-left-radius: 0 !important;
+    border-bottom-left-radius: 0 !important;
+    padding: 0 8px !important;
+}
+
+.input {
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid #dcdcdc;
+    border-radius: 6px;
+    outline: none;
+}
+
+.card {
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.table-wrapper {
+    flex: 1;
+    overflow: auto; 
+    border-radius: 8px;
+    background: #fff;
+}
+
+.table {
+    width: 100%; 
+    border-collapse: collapse;
+}
+
+.table th, .table td {
+    padding: 10px 12px;
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.table thead th {
+    position: sticky;
+    top: 0;
+    background: #f9fafb;
+    z-index: 10;
+    font-weight: 600;
+}
+
+.candidate-name-cell {
+    display: flex; 
+    align-items: center;
+    padding: 4px 0; 
+}
+
+.candidate-name { color: #2563eb; cursor: pointer; }
+.candidate-name:hover { text-decoration: underline; }
+
+.column-resizer {
+    position: absolute; top: 0; right: 0; width: 8px; height: 100%;
+    cursor: col-resize; z-index: 11; 
+}
+
+/* ==========================================================================
+    6. POPUP & FORM LAYOUT
+   ========================================================================== */
+.main-form-layout {
+    display: flex;
+    align-items: stretch;
+}
+
+.left-accent-bar {
+    width: 65px;
+    flex-shrink: 0;
+    display: flex;
+    justify-content: center;
+    padding-top: 24px;
+}
+
+.right-form-fields {
+    flex: 1;
+    padding: 16px 24px 24px 16px;
+}
+
+.right-form-fields .section-title {
+    margin-top: 24px;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.popup-body { max-height: 75vh; overflow-y: auto; }
+
+.header-info-wrapper {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.job-decri {
+    height: 120px;
+    font-family: inherit;
+    width: 100%;
+}
+
+/* ==========================================================================
+    7. UTILITIES
+   ========================================================================== */
+.cursor-pointer { cursor: pointer; }
+.hidden { display: none !important; }
+.separator-line { border-top: 1px solid #e5e7eb; margin: 16px 0; }

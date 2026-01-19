@@ -1,0 +1,26 @@
+/* Màu chữ mặc định cho nhãn */
+.text-label {
+    color: #1f2937;
+    margin-right: 8px;
+    font-weight: 600;
+    /* Màu đen/xám đậm */
+}
+
+/* CHỈ TÔ MÀU CHO PHẦN NÀY */
+.text-highlight {
+    color: #009B71;
+    font-weight: 600;
+    margin-right: 8px
+        /* Cho đậm lên một chút cho rõ ràng */
+}
+
+.no-data-text {
+    font-family: 'Inter', Helvetica, Arial, sans-serif;
+    font-size: 13px;
+    color: #111827;
+}
+
+.tag-text {
+    white-space: nowrap;
+    font-weight: 600;
+}

@@ -1,0 +1,99 @@
+/* ===============================
+    FONT SIZE UTILITIES
+================================ */
+.fz-16 { font-size: 16px; }
+.fz-18 { font-size: 18px; }
+.fz-12{font-size: 12px;}
+
+/* ===============================
+    FLEX UTILITIES
+================================ */
+.display-flex { display: flex; }
+.flex-direction-column { flex-direction: column; }
+.flex-direction-row { flex-direction: row; }
+.justify-content-start { justify-content: flex-start; }
+.justify-content-center { justify-content: center; }
+.justify-content-end { justify-content: flex-end; }
+.justify-content-between { justify-content: space-between; }
+.align-items-start { align-items: flex-start; }
+.align-items-center { align-items: center; }
+.align-items-end { align-items: flex-end; }
+.flex-1 { flex: 1; }
+.flex-wrap { flex-wrap: wrap; }
+.ml-4 {
+    margin-left: 4px;
+}
+
+.width-360{width:360px;}
+
+.align-start {
+  align-items: flex-start;
+}
+
+.mt-12 {
+  margin-top: 12px;
+}
+
+.ml-20 {
+  margin-left: 20px;
+}
+
+.red {
+  color: #ef4444;
+  margin-left: 4px;
+}
+.color-white{
+    color: white;
+}
+
+.color-black{
+    color: black;
+}
+/* ===============================
+    SPACING (MARGIN / PADDING)
+================================ */
+/* Margin */
+.m-0 { margin: 0; }
+.m-4 { margin: 4px; }
+.m-8 { margin: 8px; }
+.m-12 { margin: 12px; }
+.m-16 { margin: 16px; }
+.mt-4 { margin-top: 4px; }
+.mt-8 { margin-top: 8px; }
+.mt-16 { margin-top: 16px; }
+.mb-4 { margin-bottom: 4px; }
+.mb-8 { margin-bottom: 8px; }
+.mb-16 { margin-bottom: 16px; }
+.ml-8 { margin-left: 8px; }
+.mr-8 { margin-right: 8px;}
+.mr-16{ margin-right: 16px;}
+.mr-32{ margin-right: 32px;}
+.mr-24{ margin-right: 24px;}
+
+/* Padding */
+.p-4 { padding: 4px; }
+.p-8 { padding: 8px; }
+.p-12 { padding: 12px; }
+.p-16 { padding: 16px; }
+.pt-8 { padding-top: 8px; }
+.pb-8 { padding-bottom: 8px; }
+.pl-8 { padding-left: 8px; }
+.pl-16 { padding-left: 16px; }
+.pr-8 { padding-right: 8px; }
+.fw-700 {
+    font-weight: 700;
+}
+
+/* ===============================
+    TEXT UTILITIES
+================================ */
+.text-left { text-align: left; }
+.text-center { text-align: center; }
+.text-right { text-align: right; }
+.text-bold { font-weight: 700; }
+.text-normal { font-weight: 400; }
+.text-muted { color: #888; }
+.text-primary { color: #2f80ed; }
+.text-danger { color: #eb5757; }
+.text-success { color: #27ae60; }
+.text-gray-light { color: #c5ccd5; }

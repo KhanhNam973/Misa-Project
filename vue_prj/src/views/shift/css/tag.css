@@ -1,0 +1,27 @@
+/* Style cho từng tag */
+.filter-tag {
+    display: flex;
+    align-items: center;
+    background-color: #f3f4f6; 
+    border-radius: 4px;
+    padding: 4px 8px;
+    height: 32px;
+    color: 111827;
+    font-size: 13px;
+}
+
+/* Các tùy chỉnh thêm cho tag để đẹp hơn */
+.filter-tag {
+    display: flex;
+    align-items: center;
+    background: #f3f4f6;
+    padding: 4px 10px;
+    border-radius: 4px;
+    margin-right: 8px;
+    font-size: 13px;
+    border: 1px solid #e5e7eb;
+}
+
+.tag-content {
+    margin-right: 6px;
+}
